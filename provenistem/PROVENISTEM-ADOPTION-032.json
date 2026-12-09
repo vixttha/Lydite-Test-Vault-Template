@@ -1,0 +1,50 @@
+{
+  "added_upstream_paths": [
+    "provenistem/DISTRIBUTION-MANIFEST.json",
+    "provenistem/LIBRARY-AGENT-GUIDE.md",
+    "provenistem/MIT-LICENSE.md",
+    "provenistem/PROVENISTEM-LICENSE.md",
+    "provenistem/PROVENISTEM-NOTICE.md",
+    "provenistem/docs/ADOPTION.md",
+    "provenistem/docs/ISOLATION.md",
+    "provenistem/docs/LIFECYCLE.md",
+    "provenistem/docs/ONE-WAY-BOUNDARY.md",
+    "provenistem/docs/PORTABILITY-AND-MODULE-CONTRACT.json",
+    "provenistem/docs/PORTABILITY-AND-MODULE-CONTRACT.md",
+    "provenistem/docs/PRODUCT-SCOPE-LOCK.md",
+    "provenistem/docs/PROVENANCE.md",
+    "provenistem/features/README.md",
+    "provenistem/features/records/.gitkeep",
+    "provenistem/ideas/README.md",
+    "provenistem/ideas/records/.gitkeep",
+    "provenistem/tools/adopter.py",
+    "provenistem/tools/license_guard.py"
+  ],
+  "archived_originals": {
+    "provenistem/LICENSE": "provenistem/legacy-provenistem-pre-032/LICENSE",
+    "provenistem/tools/library.py": "provenistem/legacy-provenistem-pre-032/tools/library.py"
+  },
+  "changed_upstream_paths": [
+    "provenistem/LICENSE",
+    "provenistem/tools/library.py"
+  ],
+  "custom_paths": [
+    "README.md"
+  ],
+  "historical_comparison_source": "e36fcd6d12633395e9b573228c0797ade9e775b0",
+  "library_root": "provenistem",
+  "license_boundary": "Prior license/notice bytes preserved wherever replaced; .32 license only covers its authorized portable scope, not adopter records or independent host works.",
+  "main_baseline": "eae4c9d9d56ed132b400d7c0f56a9babfe5cba07",
+  "manifest_sha256": "c1a5ce5626d35bac75690944dcd61399c28aa490747bf36bd52334f75d556c84",
+  "permanent_ref": "provenistem",
+  "predecessor": "5ef7b73a85e4e648855ed427c0686184ada5b061",
+  "profile": "tools",
+  "record_bytes_preserved": true,
+  "records": {
+    "features": 7,
+    "ideas": 6
+  },
+  "reviewed_legacy_replacements": [],
+  "source_commit": "9e0308b01b1276869eeb3021b748da3677ff4ce5",
+  "source_release": "https://github.com/vixttha/Provenistem/releases/tag/v0.0.2.32"
+}
